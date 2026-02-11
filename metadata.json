@@ -1,0 +1,7 @@
+{
+  "name": "Artisan Oak Furniture",
+  "description": "A high-end carpenter's website specializing in bespoke furniture with AI-powered quote estimation and a persistent WhatsApp connection.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
